@@ -1,0 +1,1 @@
+Github tags feed: `https://github.com/{:user}/{:repository}/tags.atom`
